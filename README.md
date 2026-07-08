@@ -30,22 +30,6 @@ ceo_or_founder
 
 If the output columns do not exist, the script creates them.
 
-## Setup
-
-Create and activate a virtual environment:
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-```
-
-Install dependencies:
-
-```bash
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-```
-
 ## Google Sheets Access
 
 Place your Google service account JSON file in this folder:
@@ -53,8 +37,6 @@ Place your Google service account JSON file in this folder:
 ```text
 service_account.json
 ```
-
-Share the Google Sheet with the service account email address. The email address is inside `service_account.json` under `client_email`.
 
 ## Environment Variables
 
